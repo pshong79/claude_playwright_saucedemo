@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target":           "ES2022",
+    "module":           "commonjs",
+    "moduleResolution": "node",
+    "strict":           true,
+    "esModuleInterop":  true,
+    "skipLibCheck":     true,
+    "outDir":           "dist",
+    "baseUrl":          ".",
+    "paths": {
+      "@support/*":   ["support/*"],
+      "@fixtures/*":  ["fixtures/*"],
+      "@helpers/*":   ["helpers/*"],
+      "@factories/*": ["factories/*"]
+    }
+  },
+  "include": [
+    "tests/**/*.ts",
+    "fixtures/**/*.ts",
+    "helpers/**/*.ts",
+    "factories/**/*.ts",
+    "support/**/*.ts",
+    "playwright.config.ts"
+  ]
+}
